@@ -14,7 +14,7 @@ export default function BetaBanner() {
       role="dialog"
       aria-label="Beta access is open"
       data-testid="beta-banner"
-      className="fixed inset-x-0 bottom-0 z-50 max-h-[100dvh] overflow-y-auto sm:min-h-[46vh] flex flex-col bg-gradient-to-r from-[#0F1B3D] to-[#1E3A8A] sm:from-[#0F1B3D]/[0.96] sm:to-[#1E3A8A]/[0.92] text-white shadow-[0_-16px_40px_rgba(15,27,61,0.25)]"
+      className="sticky bottom-0 z-50 w-full max-h-[100dvh] overflow-y-auto sm:min-h-[max(calc(46vh+24px),calc(100vh-470px))] flex flex-col bg-gradient-to-r from-[#0F1B3D] to-[#1E3A8A] sm:from-[#0F1B3D]/[0.96] sm:to-[#1E3A8A]/[0.92] text-white shadow-[0_-16px_40px_rgba(15,27,61,0.25)]"
     >
       {/* Top border: orange fading to blue */}
       <div
