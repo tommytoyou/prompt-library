@@ -15,23 +15,23 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     template: "%s | PromptLibrary",
-    default: "PromptLibrary — Free AI Prompts for Solopreneurs & Small Business",
+    default: "PromptLibrary — AI Prompts for Solopreneurs & Small Business",
   },
   description:
-    "A free library of ready-to-use AI prompts for marketing, sales, content creation, and business operations. Built for solopreneurs and small business owners.",
+    "A library of ready-to-use AI prompts for marketing, sales, content creation, and business operations. Built for solopreneurs and small business owners.",
   openGraph: {
     type: "website",
     siteName: "PromptLibrary",
-    title: "PromptLibrary — Free AI Prompts for Solopreneurs & Small Business",
+    title: "PromptLibrary — AI Prompts for Solopreneurs & Small Business",
     description:
-      "Copy-and-customize AI prompts for marketing, sales, content, and operations. Free, no account required.",
+      "Copy-and-customize AI prompts for marketing, sales, content, and operations. No account required.",
     url: "/",
   },
   twitter: {
     card: "summary",
-    title: "PromptLibrary — Free AI Prompts for Solopreneurs",
+    title: "PromptLibrary — AI Prompts for Solopreneurs",
     description:
-      "Ready-to-use AI prompts for your business. Marketing, sales, content, ops and more. Free.",
+      "Ready-to-use AI prompts for your business. Marketing, sales, content, ops and more.",
   },
   icons: {
     icon: [

@@ -1,9 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import { useEffect, useState } from "react";
-
-const STORAGE_KEY = "betaBannerDismissed";
 
 const PILLS = [
   { label: "Claude", key: "claude" },
@@ -14,30 +9,6 @@ const PILLS = [
 ];
 
 export default function BetaBanner() {
-  const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    let dismissed = false;
-    try {
-      dismissed = sessionStorage.getItem(STORAGE_KEY) === "1";
-    } catch {}
-    if (!dismissed) setOpen(true);
-  }, []);
-
-  const close = () => {
-    try {
-      sessionStorage.setItem(STORAGE_KEY, "1");
-    } catch {}
-    setOpen(false);
-  };
-
-  const startNow = () => {
-    close();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
-  if (!open) return null;
-
   return (
     <div
       role="dialog"
@@ -59,17 +30,6 @@ export default function BetaBanner() {
           5
         </span>
       </div>
-
-      <button
-        type="button"
-        onClick={close}
-        aria-label="Close banner"
-        className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full text-white/60 hover:bg-white/10 hover:text-white transition-colors"
-      >
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" className="h-5 w-5">
-          <path d="M5 5l10 10M15 5L5 15" strokeLinecap="round" />
-        </svg>
-      </button>
 
       <div className="relative flex-1 flex">
         <div className="w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-[60px] pt-8 pb-8 sm:pt-7 sm:pb-9 flex flex-col lg:flex-row gap-8 lg:gap-12">
@@ -111,18 +71,13 @@ export default function BetaBanner() {
 
           {/* Right column */}
           <div className="w-full lg:w-[290px] lg:mr-[60px] lg:pt-[60px] flex flex-col items-stretch lg:items-start">
-            <button
-              type="button"
-              onClick={startNow}
-              className="w-full rounded-lg bg-gradient-to-r from-amber-400 to-orange-500 px-8 py-4 text-xl font-extrabold tracking-wide text-[#0F1B3D] shadow-lg shadow-orange-500/25 hover:from-amber-300 hover:to-orange-400 hover:shadow-orange-500/40 transition-all"
+            <Link
+              href="/browse"
+              className="block text-center w-full rounded-lg bg-gradient-to-r from-amber-400 to-orange-500 px-8 py-4 text-xl font-extrabold tracking-wide text-[#0F1B3D] shadow-lg shadow-orange-500/25 hover:from-amber-300 hover:to-orange-400 hover:shadow-orange-500/40 transition-all"
             >
               START NOW
-            </button>
-            <p className="mt-4 text-sm font-bold text-center lg:text-left">
-              <span className="text-white">Free during beta.</span>{" "}
-              <span className="text-amber-400">Paywall coming soon.</span>
-            </p>
-            <p className="mt-3 text-base font-bold text-[#7EA6F7] text-center lg:text-left">
+            </Link>
+            <p className="mt-4 text-base font-bold text-[#7EA6F7] text-center lg:text-left">
               aipromptlibrary.us
             </p>
           </div>
