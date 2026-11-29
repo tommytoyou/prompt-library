@@ -9,7 +9,7 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aipromptlibrary.us";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.aipromptlibrary.us";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
