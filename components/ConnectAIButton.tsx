@@ -14,18 +14,18 @@ export default function ConnectAIButton() {
     <div className="mb-10 flex flex-col items-center gap-4">
       <div className="flex flex-wrap items-center justify-center gap-2">
         <Badge>
-          <Image src="/logos/openai.png" alt="" width={14} height={14} className="mr-1.5 h-3.5 w-auto" />
-          ChatGPT
-        </Badge>
-        <Badge>
           <Image src="/logos/claude.png" alt="" width={14} height={14} className="mr-1.5 h-3.5 w-auto" />
           Claude
         </Badge>
         <Badge>
-          <Image src="/logos/gemini.png" alt="" width={40} height={9} className="h-2.5 w-auto" />
+          <Image src="/logos/gemini.png" alt="Gemini" width={40} height={9} className="h-2.5 w-auto" />
         </Badge>
-        <Badge>Grok</Badge>
+        <Badge>
+          <Image src="/logos/openai.png" alt="" width={14} height={14} className="mr-1.5 h-3.5 w-auto" />
+          ChatGPT
+        </Badge>
         <Badge>Manus</Badge>
+        <Badge>Grok</Badge>
       </div>
       <Link
         href="/connect"

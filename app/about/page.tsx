@@ -32,7 +32,7 @@ export default function AboutPage() {
             <div className="bg-white rounded-xl border border-stone-200 p-6">
               <h2 className="font-bold text-stone-900 text-sm mb-3">The problem it solves</h2>
               <p className="text-stone-600 text-sm leading-relaxed">
-                AI tools like ChatGPT, Claude, and Gemini are incredibly powerful, but getting
+                AI tools like Claude, Gemini, and ChatGPT are incredibly powerful, but getting
                 useful output requires knowing how to ask. Most people get generic results because
                 they use generic prompts.
               </p>
@@ -68,7 +68,7 @@ export default function AboutPage() {
                   "Browse by category or search for what you need.",
                   "Open a prompt page and read the use case to confirm it fits.",
                   'Click "Copy Prompt" to copy the full prompt to your clipboard.',
-                  "Paste it into ChatGPT, Claude, Gemini, or Midjourney.",
+                  "Paste it into Claude, Gemini, ChatGPT, or Midjourney.",
                   "Replace the bracketed [VARIABLES] with your specific details.",
                   "Run it and get a result tailored to your business.",
                 ].map((step, i) => (

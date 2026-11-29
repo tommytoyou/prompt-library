@@ -6,7 +6,7 @@ import Fuse from "fuse.js";
 import PromptCard from "@/components/PromptCard";
 import { Category, Prompt, AiTool } from "@/types";
 
-const AI_TOOLS: AiTool[] = ["ChatGPT", "Claude", "Gemini", "Midjourney"];
+const AI_TOOLS: AiTool[] = ["Claude", "Gemini", "ChatGPT", "Midjourney"];
 
 const toolDots: Record<AiTool, string> = {
   ChatGPT: "bg-emerald-500",

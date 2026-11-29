@@ -52,9 +52,9 @@ export default function Footer() {
           © 2025 PromptLibrary. All rights reserved.
         </div>
         <p className="mt-4 text-xs text-stone-400">
-          Claude, ChatGPT, Gemini, Grok, and Manus are trademarks of their respective owners.
-          This site is not affiliated with, endorsed by, or sponsored by Anthropic, OpenAI,
-          Google, xAI, or Manus.
+          Claude, Gemini, ChatGPT, Manus, and Grok are trademarks of their respective owners.
+          This site is not affiliated with, endorsed by, or sponsored by Anthropic, Google,
+          OpenAI, Manus, or xAI.
         </p>
       </div>
     </footer>

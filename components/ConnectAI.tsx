@@ -4,9 +4,9 @@ import { useEffect, useState } from "react";
 
 const FALLBACK_ORIGIN = "https://prompt-library-gilt.vercel.app";
 
-export type AiKey = "chatgpt" | "claude" | "gemini" | "grok" | "manus";
+export type AiKey = "claude" | "gemini" | "chatgpt" | "manus" | "grok";
 
-export const AI_ORDER: AiKey[] = ["chatgpt", "claude", "gemini", "grok", "manus"];
+export const AI_ORDER: AiKey[] = ["claude", "gemini", "chatgpt", "manus", "grok"];
 
 export const AIS: Record<
   AiKey,

@@ -52,7 +52,7 @@ export default function HomePage() {
             in Seconds.
           </h1>
           <p className="text-lg text-muted max-w-2xl mx-auto mb-8 leading-relaxed">
-            Search thousands of production-ready prompts for Claude, ChatGPT, Gemini, and other
+            Search thousands of production-ready prompts for Claude, Gemini, ChatGPT, and other
             leading AI models. Customize them instantly and integrate them into your workflow.
           </p>
 

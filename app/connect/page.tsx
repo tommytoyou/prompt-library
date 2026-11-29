@@ -7,7 +7,7 @@ import promptsData from "@/data/prompts.json";
 export const metadata: Metadata = {
   title: "Connect Your AI",
   description:
-    "Connect the AI Prompt Library to ChatGPT, Claude, Gemini, Grok, or Manus and pull prompts straight into your chats.",
+    "Connect the AI Prompt Library to Claude, Gemini, ChatGPT, Manus, or Grok and pull prompts straight into your chats.",
 };
 
 export default function ConnectPage() {

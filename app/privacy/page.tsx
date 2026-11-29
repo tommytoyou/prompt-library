@@ -28,7 +28,7 @@ const sections = [
   },
   {
     title: "Third-party services",
-    body: `Prompt text on this site references third-party AI tools including ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google), and Midjourney. We are not affiliated with these services and are not responsible for their privacy practices. When you copy a prompt and use it in one of these tools, you are subject to that service's terms and privacy policy.`,
+    body: `Prompt text on this site references third-party AI tools including Claude (Anthropic), Gemini (Google), ChatGPT (OpenAI), and Midjourney. We are not affiliated with these services and are not responsible for their privacy practices. When you copy a prompt and use it in one of these tools, you are subject to that service's terms and privacy policy.`,
   },
   {
     title: "Data security",
