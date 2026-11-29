@@ -73,8 +73,13 @@ export default function ConnectAI({ initial = "claude" }: { initial?: AiKey }) {
 
   useEffect(() => {
     setOrigin(window.location.origin);
-    const fromHash = window.location.hash.replace("#", "") as AiKey;
-    if (AI_ORDER.includes(fromHash)) setActive(fromHash);
+    const syncFromHash = () => {
+      const fromHash = window.location.hash.replace("#", "") as AiKey;
+      if (AI_ORDER.includes(fromHash)) setActive(fromHash);
+    };
+    syncFromHash();
+    window.addEventListener("hashchange", syncFromHash);
+    return () => window.removeEventListener("hashchange", syncFromHash);
   }, []);
 
   const url = `${origin}/api/mcp`;

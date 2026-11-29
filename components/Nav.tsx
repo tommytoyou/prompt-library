@@ -14,13 +14,13 @@ export default function Nav() {
           <div className="flex items-center gap-2 sm:gap-4">
             <Link
               href="/connect"
-              className="hidden sm:block text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors"
+              className="hidden sm:block font-bold text-lg tracking-tight text-stone-600 hover:text-stone-900 transition-colors"
             >
               Connect your AI
             </Link>
             <Link
               href="/browse"
-              className="hidden sm:block text-sm font-medium text-stone-600 hover:text-stone-900 transition-colors"
+              className="hidden sm:block font-bold text-lg tracking-tight text-stone-600 hover:text-stone-900 transition-colors"
             >
               Browse All
             </Link>

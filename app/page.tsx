@@ -5,6 +5,7 @@ import PromptCard from "@/components/PromptCard";
 import SearchBar from "@/components/SearchBar";
 import DesignedFor from "@/components/DesignedFor";
 import ConnectAIButton from "@/components/ConnectAIButton";
+import BetaBanner from "@/components/BetaBanner";
 import categoriesData from "@/data/categories.json";
 import promptsData from "@/data/prompts.json";
 import { Category, Prompt } from "@/types";
@@ -148,6 +149,7 @@ export default function HomePage() {
       </section>
 
       <Footer />
+      <BetaBanner />
     </>
   );
 }
