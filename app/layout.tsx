@@ -9,7 +9,7 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://promptlibrary.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aipromptlibrary.us";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -26,12 +26,21 @@ export const metadata: Metadata = {
     description:
       "Copy-and-customize AI prompts for marketing, sales, content, and operations. No account required.",
     url: "/",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "One prompt library. Five powerful AIs.",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "PromptLibrary — AI Prompts for Solopreneurs",
     description:
       "Ready-to-use AI prompts for your business. Marketing, sales, content, ops and more.",
+    images: ["/og-image.png"],
   },
   icons: {
     icon: [
