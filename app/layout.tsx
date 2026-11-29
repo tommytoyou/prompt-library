@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
+        url: "/og-banner.png",
+        width: 523,
+        height: 250,
         alt: "One prompt library. Five powerful AIs.",
       },
     ],
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     title: "PromptLibrary — AI Prompts for Solopreneurs",
     description:
       "Ready-to-use AI prompts for your business. Marketing, sales, content, ops and more.",
-    images: ["/og-image.png"],
+    images: ["/og-banner.png"],
   },
   icons: {
     icon: [
